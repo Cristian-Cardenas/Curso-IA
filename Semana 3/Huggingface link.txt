@@ -1,0 +1,2 @@
+https://huggingface.co/CrisC4/vit-frijol
+https://colab.research.google.com/drive/1jWu_TG-wFizzGYhZQH8jo5onSK22KU1_?usp=sharing
